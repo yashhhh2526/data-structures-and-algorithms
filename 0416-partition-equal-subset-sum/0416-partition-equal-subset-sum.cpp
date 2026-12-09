@@ -1,24 +1,21 @@
 class Solution {
 private:
-    bool solve(int i, vector<int>& arr, int curr, int sum,
+    bool solve(int i, vector<int>& arr, int target,
                vector<vector<int>>& dp) {
 
-        if (curr == sum) {
-            return true;
+        if(target == 0) return true;
+        if(i == 0) return arr[i] == target;
+        if(dp[i][target] != -1){
+            return dp[i][target];
         }
 
-        if (i == arr.size() || curr > sum) {
-            return false;
+        bool notpick = solve(i - 1, arr, target, dp);
+        bool pick = false;
+        if(target >= arr[i]){
+            pick = solve(i - 1, arr,target - arr[i], dp);
         }
 
-        if (dp[i][curr] != -1) {
-            return dp[i][curr];
-        }
-
-        bool pick = solve(i + 1, arr, curr + arr[i], sum, dp);
-        bool notpick = solve(i + 1, arr, curr, sum, dp);
-
-        return dp[i][curr] = pick || notpick;
+        return dp[i][target] = pick || notpick;
     }
 
 public:
@@ -36,6 +33,6 @@ public:
 
         vector<vector<int>> dp(n, vector<int>(target + 1, -1));
 
-        return solve(0, arr, 0, target, dp);
+        return solve(n-1, arr, target, dp);
     }
 };
