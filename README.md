@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0213-house-robber-ii) |
+| [0322-coin-change](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0509-fibonacci-number) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0239-sliding-window-maximum) |
 | [0260-single-number-iii](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0260-single-number-iii) |
+| [0322-coin-change](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0435-non-overlapping-intervals) |
@@ -427,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0207-course-schedule) |
+| [0322-coin-change](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0322-coin-change) |
 | [0547-number-of-provinces](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0994-rotting-oranges) |
@@ -618,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
@@ -625,4 +629,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0416-partition-equal-subset-sum) |
 | [1049-last-stone-weight-ii](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/1049-last-stone-weight-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/yashhhh2526/data-structures-and-algorithms/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
